@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday, Taemi ✨🍃</title>
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Marcellus&family=Great+Vibes&display=swap');
+
+    body {
+        margin: 0;
+        padding: 0;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+
+        background: url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1280&q=80')
+                    no-repeat center/cover;
+        backdrop-filter: blur(3px);
+        font-family: 'Marcellus', serif;
+        color: #f4f1e8;
+        position: relative;
+        overflow: hidden;
+    }
+
+    .overlay {
+        position: absolute;
+        inset: 0;
+        background: rgba(20, 35, 21, 0.55);
+        backdrop-filter: blur(2px);
+    }
+
+    .container {
+        position: relative;
+        z-index: 2;
+        padding: 30px;
+        max-width: 700px;
+        animation: fade 2.5s ease forwards;
+    }
+
+    h1 {
+        font-family: 'Great Vibes', cursive;
+        font-size: 4.3rem;
+        margin-bottom: 0.5rem;
+        color: #e3d7b9;
+        text-shadow: 0 0 10px #4e693d, 0 0 20px #d9cbb4;
+    }
+
+    .message {
+        font-size: 1.4rem;
+        line-height: 1.8;
+        text-shadow: 0 0 8px rgba(0,0,0,0.6);
+    }
+
+    .sparkle {
+        width: 6px;
+        height: 6px;
+        border-radius: 50%;
+        background: #fffddb;
+        position: absolute;
+        animation: twinkle 3s infinite ease-in-out;
+        opacity: 0.8;
+        box-shadow: 0 0 12px #fffddb;
+    }
+
+    @keyframes fade {
+        from { opacity: 0; transform: translateY(20px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes twinkle {
+        0%, 100% { transform: scale(1); opacity: 0.2; }
+        50% { transform: scale(1.6); opacity: 1; }
+    }
+</style>
+</head>
+<body>
+<div class="overlay"></div>
+
+<div class="container">
+    <h1>Happy Birthday, Taemi ✨</h1>
+
+    <p class="message">
+        May your wonderful artistic mind always be blessed,<br>
+        Cheers to more years of horse riding, stargazing, and spicy food 🌙🍃<br><br>
+        On this enchanted day, I celebrate you for being you and hope to see you grow more beautiful of heart and mind —<br>
+        gentle spirit, glowing heart, and all the magic you bring.<br><br>
+        Wishing you a year filled with wonder, joy, and beautiful sunsets ✨💚
+    </p>
+</div>
+
+<!-- Sparkles -->
+<script>
+for(let i=0; i<40; i++){
+    let s = document.createElement("div");
+    s.className = "sparkle";
+    s.style.top = Math.random()*100 + "%";
+    s.style.left = Math.random()*100 + "%";
+    s.style.animationDuration = 2 + Math.random()*3 + "s";
+    document.body.appendChild(s);
+}
+</script>
+
+</body>
+</html>
